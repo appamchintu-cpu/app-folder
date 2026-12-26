@@ -1,0 +1,87 @@
+window {
+    background-color: #18181e;
+    color: #eceef4;
+}
+
+.sidebar {
+    background-color: #1f1f27;
+    border-right: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 14px;
+}
+
+.sidebar-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #f4f5f8;
+}
+
+.folder-list, .apps-list {
+    background-color: transparent;
+}
+
+.folder-list row {
+    border-radius: 10px;
+    padding: 8px 10px;
+    margin-bottom: 4px;
+}
+
+.folder-list row:selected {
+    background-color: rgba(98, 148, 255, 0.22);
+    border: 1px solid rgba(98, 148, 255, 0.45);
+}
+
+.apps-list row {
+    background-color: rgba(255, 255, 255, 0.03);
+    border: 1px solid rgba(255, 255, 255, 0.06);
+    border-radius: 12px;
+    padding: 8px 12px;
+    margin-bottom: 6px;
+}
+
+.editor-pane {
+    padding: 18px 22px;
+}
+
+.section-card {
+    background-color: #202029;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 14px;
+}
+
+.section-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: #f0f2f8;
+    margin-bottom: 10px;
+}
+
+.muted-text {
+    color: rgba(220, 224, 236, 0.62);
+    font-size: 12px;
+}
+
+.primary-btn {
+    background-color: #3b78ff;
+    background-image: none;
+    color: #ffffff;
+    font-weight: 600;
+    border-radius: 8px;
+    padding: 7px 16px;
+    border: none;
+}
+
+.primary-btn:hover {
+    background-color: #4f88ff;
+}
+
+.danger-btn {
+    color: #ff7b7b;
+}
+
+.status-ok {
+    color: #6ee7a8;
+    font-size: 12px;
+    font-weight: 500;
+}

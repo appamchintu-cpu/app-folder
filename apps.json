@@ -1,0 +1,48 @@
+{
+  "title": "Quick Apps",
+  "columns": 3,
+  "icon_size": 48,
+  "position": "center",
+  "apps": [
+    {
+      "name": "Firefox",
+      "icon": "firefox",
+      "command": "firefox"
+    },
+    {
+      "name": "Terminal",
+      "icon": "utilities-terminal",
+      "command": "gnome-terminal"
+    },
+    {
+      "name": "Files",
+      "icon": "system-file-manager",
+      "command": "nemo"
+    },
+    {
+      "name": "VS Code",
+      "icon": "visual-studio-code",
+      "command": "code"
+    },
+    {
+      "name": "Obsidian",
+      "icon": "obsidian",
+      "command": "/home/chintu/.local/bin/obsidian"
+    },
+    {
+      "name": "Text Editor",
+      "icon": "accessories-text-editor",
+      "command": "xed"
+    },
+    {
+      "name": "Calculator",
+      "icon": "accessories-calculator",
+      "command": "gnome-calculator"
+    },
+    {
+      "name": "Gmail",
+      "icon": "/home/chintu/.local/share/icons/hicolor/512x512/apps/chrome-fmgjjmmmlfnkbppncabfkddbjimcfncm-Default.png",
+      "command": "/opt/google/chrome/google-chrome --profile-directory=Default --app-id=fmgjjmmmlfnkbppncabfkddbjimcfncm"
+    }
+  ]
+}

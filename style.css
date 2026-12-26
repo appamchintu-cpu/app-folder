@@ -1,0 +1,64 @@
+/* Transparent outer window so only the inner rounded card is visible */
+window {
+    background-color: transparent;
+}
+
+/* Main mobile-style folder card */
+.folder-container {
+    background-color: rgba(24, 24, 30, 0.96);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 24px;
+    padding: 20px 22px 22px 22px;
+    margin: 8px;
+}
+
+.folder-title {
+    color: rgba(244, 244, 248, 0.95);
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: 0.4px;
+    margin-bottom: 14px;
+}
+
+.app-grid {
+    background-color: transparent;
+}
+
+/* Individual app tile button */
+.app-button {
+    background-color: transparent;
+    background-image: none;
+    border: 1px solid transparent;
+    border-radius: 16px;
+    padding: 12px 10px;
+    box-shadow: none;
+    transition: background-color 140ms ease, border-color 140ms ease;
+}
+
+.app-button:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+    border-color: rgba(255, 255, 255, 0.12);
+}
+
+.app-button:active {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.app-button:focus {
+    outline: none;
+    border-color: rgba(130, 170, 255, 0.55);
+    background-color: rgba(130, 170, 255, 0.10);
+}
+
+.app-label {
+    color: rgba(232, 234, 240, 0.92);
+    font-size: 12px;
+    font-weight: 500;
+    margin-top: 6px;
+}
+
+.empty-label {
+    color: rgba(200, 200, 210, 0.7);
+    font-size: 13px;
+    padding: 24px;
+}
